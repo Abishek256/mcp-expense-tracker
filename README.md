@@ -211,9 +211,6 @@ The project was tested using:
 
 **Abishek Murugan**
 
-- GitHub: [Abishek256](https://github.com/Abishek256)
-- LinkedIn: Add your LinkedIn profile URL here
-
 ---
 
 If you find this project useful, consider giving the repository a star!
