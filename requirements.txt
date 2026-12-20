@@ -1,4 +1,9 @@
+
 mcp
 fastapi
 uvicorn
 pydantic
+langchain-ollama
+langgraph
+langsmith
+python-dotenv

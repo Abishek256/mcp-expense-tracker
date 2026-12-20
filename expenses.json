@@ -1,0 +1,26 @@
+[
+    {
+        "expense_id": 1,
+        "category": "Food",
+        "amount": 250.0,
+        "description": "Lunch"
+    },
+    {
+        "expense_id": 2,
+        "category": "Travel",
+        "amount": 1200.0,
+        "description": "Bus ticket"
+    },
+    {
+        "expense_id": 3,
+        "category": "Food",
+        "amount": 250.0,
+        "description": "Lunch"
+    },
+    {
+        "expense_id": 4,
+        "category": "Travel",
+        "amount": 1200.0,
+        "description": "Bus ticket"
+    }
+]
